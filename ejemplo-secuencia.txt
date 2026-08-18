@@ -1,0 +1,5 @@
+# Un paso por línea:  nombre del paso | tokens que usa
+1 · Invitación sin nota   | nombre, empresa
+2 · Mensaje de apertura   | nombre, empresa, sector
+3 · Follow-up con señal   | nombre, senal
+4 · Último toque          | nombre, titular, senal
